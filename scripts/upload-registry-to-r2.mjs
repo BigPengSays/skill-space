@@ -2,7 +2,7 @@
 /**
  * Upload skills.json and chunk files (skills-*.json) to Cloudflare R2 (CDN).
  * Used after skill-scan completes. Requires R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_ENDPOINT.
- * Optional: R2_BUCKET (default "skill-market").
+ * Optional: R2_BUCKET (default "skillspace").
  */
 import fs from "fs/promises";
 import path from "path";
@@ -20,7 +20,7 @@ async function main() {
     process.exit(1);
   }
 
-  const bucket = process.env.R2_BUCKET || "skill-market";
+  const bucket = process.env.R2_BUCKET || "skillspace";
 
   const mainJson = await fs.readFile(mainPath, "utf-8");
   const mainData = JSON.parse(mainJson);

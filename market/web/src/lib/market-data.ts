@@ -77,7 +77,7 @@ function buildDetailsUrl(
   return `https://github.com/${owner}/${repository}/blob/${displayBranch(repo)}/${skillPath}/SKILL.md`;
 }
 
-export const CDN_BASE_URL = "https://cdn.skillmarket.cc";
+export const CDN_BASE_URL = "https://cdn.skillspace.cc";
 
 const ZIP_BASE_URL = `${CDN_BASE_URL}/zips`;
 

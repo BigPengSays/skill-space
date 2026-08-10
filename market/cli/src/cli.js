@@ -18,38 +18,38 @@ import {
 } from "./utils/formatting.js";
 
 const DEFAULT_REGISTRY_URL =
-  "https://raw.githubusercontent.com/coolzwc/open-skill-market/main/market/skills.json";
+  "https://raw.githubusercontent.com/BigPengSays/skill-space/main/market/skills.json";
 const ZIP_BASE_URL =
-  process.env.SKILL_MARKET_ZIP_URL || "https://cdn.skillmarket.cc/zips";
-const META_FILENAME = ".skill-market-meta.json";
+  process.env.SKILLSPACE_ZIP_URL || "https://cdn.skillspace.cc/zips";
+const META_FILENAME = ".skillspace-meta.json";
 const SKILL_FILENAME = "SKILL.md";
 
 const TOOL_KEYS = ["cursor", "claude", "codex", "copilot", "openclaw", "gemini"];
 
 function printHelp() {
-  console.log(`skill-market
+  console.log(`skillspace
 
 Usage:
-  npx skill-market list [--tool <cursor|claude|codex|copilot|openclaw|gemini>]
-  npx skill-market search <keyword>
-  npx skill-market install <skill-id-or-name> [--tool <...>] [--dir <path>] [--check] [--force]
-  npx skill-market update <skill-id-or-name|--all> [--tool <...>] [--dir <path>] [--check] [--force]
-  npx skill-market scan [<skill-id-or-name>] [--dir <path>] [--json] [--registry <url>]
-  npx skill-market scan --installed [--tool <tool>] [--dir <path>] [--json]
-  npx skill-market scan --all [--json]
-  npx skill-market remove <skill-id-or-name> [--tool <...>] [--dir <path>] [--yes]
+  npx skillspace list [--tool <cursor|claude|codex|copilot|openclaw|gemini>]
+  npx skillspace search <keyword>
+  npx skillspace install <skill-id-or-name> [--tool <...>] [--dir <path>] [--check] [--force]
+  npx skillspace update <skill-id-or-name|--all> [--tool <...>] [--dir <path>] [--check] [--force]
+  npx skillspace scan [<skill-id-or-name>] [--dir <path>] [--json] [--registry <url>]
+  npx skillspace scan --installed [--tool <tool>] [--dir <path>] [--json]
+  npx skillspace scan --all [--json]
+  npx skillspace remove <skill-id-or-name> [--tool <...>] [--dir <path>] [--yes]
 
 Examples:
-  npx skill-market list --tool cursor
-  npx skill-market list --tool gemini
-  npx skill-market install vercel-react-best-practices --tool cursor
-  npx skill-market install <skill> --tool openclaw
-  npx skill-market install react --tool cursor --yes
-  npx skill-market update --all --tool cursor
-  npx skill-market scan brainstorming --json
-  npx skill-market scan --installed --tool cursor
-  npx skill-market scan --all --json
-  npx skill-market remove brainstorming --tool cursor --yes
+  npx skillspace list --tool cursor
+  npx skillspace list --tool gemini
+  npx skillspace install vercel-react-best-practices --tool cursor
+  npx skillspace install <skill> --tool openclaw
+  npx skillspace install react --tool cursor --yes
+  npx skillspace update --all --tool cursor
+  npx skillspace scan brainstorming --json
+  npx skillspace scan --installed --tool cursor
+  npx skillspace scan --all --json
+  npx skillspace remove brainstorming --tool cursor --yes
 
 Flags:
   --registry <url>  Override registry URL
@@ -587,7 +587,7 @@ async function installOrUpdate({ skill, tool, baseDir, checkOnly, jsonMode }, ar
     }
   }
 
-  const tmpBase = await fs.mkdtemp(path.join(os.tmpdir(), "skill-market-"));
+  const tmpBase = await fs.mkdtemp(path.join(os.tmpdir(), "skillspace-"));
 
   try {
     const { sourceUrl, extractedSkillDir } = await extractRemoteSkill(
@@ -948,7 +948,7 @@ async function runScan(registry, args) {
     if (!jsonMode) console.log("Scanning all registry skills...");
 
     const results = [];
-    const tmpBase = await fs.mkdtemp(path.join(os.tmpdir(), "skill-market-scan-"));
+    const tmpBase = await fs.mkdtemp(path.join(os.tmpdir(), "skillspace-scan-"));
 
     try {
       for (const skill of registry.allSkills.map((item) =>
@@ -1002,7 +1002,7 @@ async function runScan(registry, args) {
   }
   if (!skill) throw new Error(`Skill not found: ${selector}`);
 
-  const tmpBase = await fs.mkdtemp(path.join(os.tmpdir(), "skill-market-scan-"));
+  const tmpBase = await fs.mkdtemp(path.join(os.tmpdir(), "skillspace-scan-"));
   try {
     const { sourceUrl, extractedSkillDir } = await extractRemoteSkill(skill, tmpBase);
     const scanResult = await scanSkillDirectory(extractedSkillDir, { detailed: true });
@@ -1089,7 +1089,7 @@ async function runRemove(registry, args) {
   // Ask for confirmation: require --yes in non-TTY mode
   if (!args.yes && (!process.stdout.isTTY || !process.stdin.isTTY)) {
     throw new Error(
-      "Non-interactive mode: use --yes to confirm removal (e.g. npx skill-market remove <skill> --yes)"
+      "Non-interactive mode: use --yes to confirm removal (e.g. npx skillspace remove <skill> --yes)"
     );
   }
 

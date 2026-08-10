@@ -118,13 +118,13 @@ type Messages = {
 
 export const MESSAGES: Record<Lang, Messages> = {
   en: {
-    siteName: "Open Skill Market",
+    siteName: "Skillspace",
     siteDescription:
       "Discover and install AI agent skills for Cursor, Claude Code, Codex CLI, and GitHub Copilot.",
     navHome: "Market",
-    heroTitle: "Open Skill Market",
+    heroTitle: "Skillspace",
     heroSubtitle:
-      "Discover, install, and manage AI agent skills for every major coding assistant -- all in one place.",
+      "Discover, install, and manage AI agent skills from across the web — all in one place.",
     searchPlaceholder: "Search by skill name, description, author, tag...",
     categoryLabel: "Category",
     noResults: "No skills found.",
@@ -166,9 +166,9 @@ export const MESSAGES: Record<Lang, Messages> = {
       "Install any skill to your favourite AI tool with a single command.",
     viewFullGuide: "View full guide",
     guideTitle: "CLI Guide",
-    guideDesc: "Complete reference for the skill-market command-line tool.",
+    guideDesc: "Complete reference for the skillspace command-line tool.",
     guideIntro:
-      "skill-market is a zero-install CLI tool powered by npx. It lets you search, install, and update AI agent skills for Cursor, Claude Code, Codex CLI, and GitHub Copilot directly from your terminal.",
+      "skillspace is a zero-install CLI tool powered by npx. It lets you search, install, and update AI agent skills for Cursor, Claude Code, Codex CLI, and GitHub Copilot directly from your terminal.",
     guideRequirements: "Requirements",
     guideRequirementsDesc: "Node.js 18+ (npx is included with npm).",
     guideCommands: "Commands",
@@ -248,12 +248,12 @@ export const MESSAGES: Record<Lang, Messages> = {
     qualityFair: "Fair",
   },
   zh: {
-    siteName: "Open Skill Market",
+    siteName: "Skillspace",
     siteDescription:
       "发现并安装适用于 Cursor、Claude Code、Codex CLI 与 GitHub Copilot 的 AI 技能。",
     navHome: "技能市场",
-    heroTitle: "Open Skill Market",
-    heroSubtitle: "一站式发现、安装和管理适用于主流 AI 编程助手的开源技能。",
+    heroTitle: "Skillspace",
+    heroSubtitle: "收录全网 AI Agent Skills，一站式发现、安装与管理。",
     searchPlaceholder: "按技能名、描述、作者、标签搜索...",
     categoryLabel: "分类",
     noResults: "未找到匹配技能。",
@@ -294,9 +294,9 @@ export const MESSAGES: Record<Lang, Messages> = {
     cliGetStartedDesc: "一行命令，即可将任意技能安装到你喜欢的 AI 工具中。",
     viewFullGuide: "查看完整指南",
     guideTitle: "CLI 使用指南",
-    guideDesc: "skill-market 命令行工具完整参考文档。",
+    guideDesc: "skillspace 命令行工具完整参考文档。",
     guideIntro:
-      "skill-market 是一个基于 npx 的零安装 CLI 工具。你可以直接在终端搜索、安装和更新适用于 Cursor、Claude Code、Codex CLI 和 GitHub Copilot 的 AI 技能。",
+      "skillspace 是一个基于 npx 的零安装 CLI 工具。你可以直接在终端搜索、安装和更新适用于 Cursor、Claude Code、Codex CLI 和 GitHub Copilot 的 AI 技能。",
     guideRequirements: "环境要求",
     guideRequirementsDesc: "Node.js 18+（npm 自带 npx）。",
     guideCommands: "命令",

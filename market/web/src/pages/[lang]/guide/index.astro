@@ -43,7 +43,7 @@ const flags = [
   <header class="topbar">
     <a class="brand" href={`/${lang}/`}>{t.siteName}</a>
     <div class="topbar-right">
-      <a class="gh-link" href="https://github.com/coolzwc/open-skill-market" target="_blank" rel="noreferrer" aria-label="GitHub">
+      <a class="gh-link" href="https://github.com/BigPengSays/skill-space" target="_blank" rel="noreferrer" aria-label="GitHub">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.694.825.576C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
       </a>
       <nav class="lang-switch" aria-label={t.language}>
@@ -111,8 +111,8 @@ const flags = [
             <p>{t.guideCmdListDesc}</p>
           </div>
           <div class="guide-code-block">
-            <code>npx skill-market list</code>
-            <code>npx skill-market list --tool claude --limit 20</code>
+            <code>npx skillspace list</code>
+            <code>npx skillspace list --tool claude --limit 20</code>
           </div>
         </div>
 
@@ -122,8 +122,8 @@ const flags = [
             <p>{t.guideCmdSearchDesc}</p>
           </div>
           <div class="guide-code-block">
-            <code>npx skill-market search react</code>
-            <code>npx skill-market search "code review"</code>
+            <code>npx skillspace search react</code>
+            <code>npx skillspace search "code review"</code>
           </div>
         </div>
 
@@ -133,8 +133,8 @@ const flags = [
             <p>{t.guideCmdInstallDesc}</p>
           </div>
           <div class="guide-code-block">
-            <code>npx skill-market install mem-search --tool cursor</code>
-            <code>npx skill-market install mem-search --tool claude</code>
+            <code>npx skillspace install mem-search --tool cursor</code>
+            <code>npx skillspace install mem-search --tool claude</code>
           </div>
         </div>
 
@@ -144,8 +144,8 @@ const flags = [
             <p>{t.guideCmdUpdateDesc}</p>
           </div>
           <div class="guide-code-block">
-            <code>npx skill-market update mem-search --tool cursor</code>
-            <code>npx skill-market update --all --tool cursor</code>
+            <code>npx skillspace update mem-search --tool cursor</code>
+            <code>npx skillspace update --all --tool cursor</code>
           </div>
         </div>
 
@@ -155,8 +155,8 @@ const flags = [
             <p>{t.guideCmdScanDesc}</p>
           </div>
           <div class="guide-code-block">
-            <code>npx skill-market scan brainstorming --json</code>
-            <code>npx skill-market scan --installed --tool cursor</code>
+            <code>npx skillspace scan brainstorming --json</code>
+            <code>npx skillspace scan --installed --tool cursor</code>
           </div>
         </div>
 
@@ -166,8 +166,8 @@ const flags = [
             <p>{t.guideCmdRemoveDesc}</p>
           </div>
           <div class="guide-code-block">
-            <code>npx skill-market remove mem-search --tool cursor</code>
-            <code>npx skill-market remove mem-search --tool cursor --yes</code>
+            <code>npx skillspace remove mem-search --tool cursor</code>
+            <code>npx skillspace remove mem-search --tool cursor --yes</code>
           </div>
         </div>
 
@@ -189,31 +189,31 @@ const flags = [
         <h2 class="guide-section-title">{t.guideExamples}</h2>
         <div class="guide-code-block examples">
           <code><span class="code-comment">{t.guideExampleComment1}</span></code>
-          <code>npx skill-market list --tool cursor --limit 20</code>
+          <code>npx skillspace list --tool cursor --limit 20</code>
           <code>&nbsp;</code>
           <code><span class="code-comment">{t.guideExampleComment2}</span></code>
-          <code>npx skill-market search react</code>
+          <code>npx skillspace search react</code>
           <code>&nbsp;</code>
           <code><span class="code-comment">{t.guideExampleComment3}</span></code>
-          <code>npx skill-market install mem-search --tool claude</code>
+          <code>npx skillspace install mem-search --tool claude</code>
           <code>&nbsp;</code>
           <code><span class="code-comment">{t.guideExampleComment4}</span></code>
-          <code>npx skill-market update mem-search --check</code>
+          <code>npx skillspace update mem-search --check</code>
           <code>&nbsp;</code>
           <code><span class="code-comment">{t.guideExampleComment5}</span></code>
-          <code>npx skill-market update --all --tool codex</code>
+          <code>npx skillspace update --all --tool codex</code>
           <code>&nbsp;</code>
           <code><span class="code-comment">{t.guideExampleComment6}</span></code>
-          <code>npx skill-market list --json --limit 50</code>
+          <code>npx skillspace list --json --limit 50</code>
           <code>&nbsp;</code>
           <code><span class="code-comment">{t.guideExampleComment7}</span></code>
-          <code>npx skill-market scan --installed --tool cursor</code>
+          <code>npx skillspace scan --installed --tool cursor</code>
           <code>&nbsp;</code>
           <code><span class="code-comment">{t.guideExampleComment8}</span></code>
-          <code>npx skill-market remove mem-search --tool cursor --yes</code>
+          <code>npx skillspace remove mem-search --tool cursor --yes</code>
           <code>&nbsp;</code>
           <code><span class="code-comment">{t.guideExampleComment9}</span></code>
-          <code>npx skill-market scan brainstorming --json</code>
+          <code>npx skillspace scan brainstorming --json</code>
         </div>
       </section>
 
@@ -263,7 +263,7 @@ const flags = [
     </div>
 
     <footer class="site-footer">
-      &copy; {new Date().getFullYear()} <a href="https://github.com/coolzwc/open-skill-market" target="_blank" rel="noreferrer">Open Skill Market</a>. MIT License.
+      &copy; {new Date().getFullYear()} <a href="https://github.com/BigPengSays/skill-space" target="_blank" rel="noreferrer">Skillspace</a>. MIT License.
     </footer>
   </main>
 </BaseLayout>

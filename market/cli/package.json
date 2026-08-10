@@ -1,10 +1,10 @@
 {
-  "name": "skill-market",
-  "version": "0.1.2",
-  "description": "Install and update AI skills from Open Skill Market",
+  "name": "skillspace",
+  "version": "0.1.0",
+  "description": "Install and update AI skills from Skillspace",
   "type": "module",
   "bin": {
-    "skill-market": "bin/skill-market.js"
+    "skillspace": "bin/skillspace.js"
   },
   "files": [
     "bin",
@@ -12,8 +12,8 @@
     "README.md"
   ],
   "scripts": {
-    "start": "node ./bin/skill-market.js",
-    "check": "node ./bin/skill-market.js --help"
+    "start": "node ./bin/skillspace.js",
+    "check": "node ./bin/skillspace.js --help"
   },
   "license": "MIT",
   "dependencies": {

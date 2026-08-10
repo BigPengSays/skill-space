@@ -3,7 +3,7 @@ import { getExpandedSkills } from "@/lib/market-data";
 
 export const GET: APIRoute = async () => {
   const skills = await getExpandedSkills();
-  const siteUrl = "https://skillmarket.cc";
+  const siteUrl = "https://skillspace.cc";
   const urls: string[] = [
     `${siteUrl}/en/`,
     `${siteUrl}/zh/`

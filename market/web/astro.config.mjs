@@ -1,7 +1,7 @@
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  site: "https://skillmarket.cc",
+  site: "https://skillspace.cc",
   i18n: {
     defaultLocale: "en",
     locales: ["en", "zh"],

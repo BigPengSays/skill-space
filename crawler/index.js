@@ -86,7 +86,7 @@ async function processPendingItems() {
   await workerPool.fetchRateLimits();
 
   const r2Enabled = isR2Configured();
-  const r2Bucket = CONFIG.zips.r2.bucket || "skill-market";
+  const r2Bucket = CONFIG.zips.r2.bucket || "skillspace";
   const r2Prefix = CONFIG.zips.r2.prefix || "zips/";
 
   let zipGenerated = 0, zipOnDisk = 0, zipErrors = 0;
@@ -322,7 +322,7 @@ async function processPendingItems() {
  * Main crawler function
  */
 async function main() {
-  console.log("=== Open Skill Market Crawler ===\n");
+  console.log("=== Skillspace Crawler ===\n");
 
   // Test mode
   if (CONFIG.testMode.enabled) {
@@ -647,7 +647,7 @@ async function main() {
     const zipProcessOrderByRepo = repoOrder.flatMap((rk) => byRepo.get(rk) || []);
 
     const r2Enabled = isR2Configured();
-    const r2Bucket = CONFIG.zips.r2.bucket || "skill-market";
+    const r2Bucket = CONFIG.zips.r2.bucket || "skillspace";
     const r2Prefix = CONFIG.zips.r2.prefix || "zips/";
 
     // Also process pending R2 uploads from last run

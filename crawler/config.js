@@ -55,9 +55,9 @@ export const CONFIG = {
 
   // This repository info (for local skills)
   thisRepo: {
-    owner: "coolzwc",
-    name: "open-skill-market",
-    url: "https://github.com/coolzwc/open-skill-market",
+    owner: "BigPengSays",
+    name: "skill-space",
+    url: "https://github.com/BigPengSays/skill-space",
   },
 
   // Repositories config file path
@@ -125,11 +125,11 @@ export const CONFIG = {
     enabled: process.env.GENERATE_ZIPS !== "false", // Allow disabling zip generation
     outputDir: path.join(__dirname, "..", "market", "zips"),
     baseUrl:
-      process.env.ZIP_BASE_URL || "https://cdn.skillmarket.cc/zips",
+      process.env.ZIP_BASE_URL || "https://cdn.skillspace.cc/zips",
     // Delete local zip file after successful R2 upload to save disk. Env: DELETE_LOCAL_AFTER_R2=true|false
     deleteLocalAfterR2Upload: process.env.DELETE_LOCAL_AFTER_R2 !== "false",
     r2: {
-      bucket: process.env.R2_BUCKET || "skill-market",
+      bucket: process.env.R2_BUCKET || "skillspace",
       prefix: "zips/",
     },
   },

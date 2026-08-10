@@ -14,7 +14,7 @@
     return "https://github.com/" + owner + "/" + repository + "/blob/" + displayBranch(repo) + "/" + skillPath + "/SKILL.md";
   }
 
-  var cdnBaseUrl = "https://cdn.skillmarket.cc";
+  var cdnBaseUrl = "https://cdn.skillspace.cc";
 
   function expandSkill(skill, repos) {
     var repoId = skill.repo || "";

@@ -1,4 +1,4 @@
-# Open Skill Market Web
+# Skillspace Web
 
 Astro + Cloudflare web app for browsing skills from `market/skills.json`.
 

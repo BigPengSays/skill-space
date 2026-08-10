@@ -19,7 +19,7 @@ const {
   type = "website"
 } = Astro.props;
 
-const siteUrl = "https://skillmarket.cc";
+const siteUrl = "https://skillspace.cc";
 const canonicalUrl = `${siteUrl}${canonicalPath}`;
 const altUrl = `${siteUrl}${altPath}`;
 ---
@@ -39,7 +39,9 @@ const altUrl = `${siteUrl}${altPath}`;
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
-    <meta property="og:site_name" content="Open Skill Market" />
+    <meta property="og:site_name" content="Skillspace" />
+    <meta name="theme-color" content="#08080e" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />

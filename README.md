@@ -1,9 +1,8 @@
-# Open Skill Market
+# Skillspace
 
-**[skillmarket.cc](https://skillmarket.cc)** — Discover, install, and manage AI agent skills for every major coding assistant.
+**[skillspace.cc](https://skillspace.cc)** — Discover, install, and manage AI agent skills from across the web.
 
-[![Website](https://img.shields.io/badge/Website-skillmarket.cc-blue?style=flat-square)](https://skillmarket.cc)
-[![npm](https://img.shields.io/npm/v/skill-market?style=flat-square&label=npx%20skill-market)](https://www.npmjs.com/package/skill-market)
+[![Website](https://img.shields.io/badge/Website-skillspace.cc-blue?style=flat-square)](https://skillspace.cc)
 
 ---
 
@@ -28,7 +27,7 @@ Skills can be stored individually in repositories or as collections in a single 
 ## Project Structure
 
 ```
-open-skill-market/
+skill-space/
 ├── skills/                   # PR-submitted skills (local)
 │   ├── .example/             # Example skill template
 │   │   └── SKILL.md
@@ -175,8 +174,8 @@ A skill receives a category tag if at least 2 keywords from that category appear
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/coolzwc/open-skill-market.git
-   cd open-skill-market
+   git clone https://github.com/BigPengSays/skill-space.git
+   cd skill-space
    ```
 
 2. Install dependencies:
@@ -227,9 +226,9 @@ npm run check
 Usage examples:
 
 ```bash
-npx skill-market search react
-npx skill-market install vercel-react-native-skills --tool cursor
-npx skill-market update vercel-react-native-skills --tool cursor
+npx skillspace search react
+npx skillspace install vercel-react-native-skills --tool cursor
+npx skillspace update vercel-react-native-skills --tool cursor
 ```
 
 Update checks:
@@ -511,7 +510,7 @@ Our crawler relies on GitHub API to discover skills across thousands of reposito
 1. **Create a GitHub Personal Access Token**:
    - Go to [GitHub Settings > Developer settings > Personal access tokens > Tokens (classic)](https://github.com/settings/tokens)
    - Click **"Generate new token (classic)"**
-   - Give it a descriptive name (e.g., "Open Skill Market Crawler")
+   - Give it a descriptive name (e.g., "Skillspace Crawler")
    - Set expiration (recommend: 90 days or longer)
    - Select scope: **`public_repo`** (only this scope is needed - read-only access to public repos)
    - Click **"Generate token"**
@@ -519,7 +518,7 @@ Our crawler relies on GitHub API to discover skills across thousands of reposito
 
 2. **Send the token to us**:
    - Email your token to: **coolzwc@gmail.com**
-   - Subject: `[Open Skill Market] GitHub Token Contribution`
+   - Subject: `[Skillspace] GitHub Token Contribution`
    - Include your GitHub username (optional, for attribution)
 
 ### Security Notes
@@ -529,7 +528,7 @@ Our crawler relies on GitHub API to discover skills across thousands of reposito
 - You can revoke your token anytime from [GitHub Settings](https://github.com/settings/tokens)
 - We recommend setting an expiration date and renewing periodically
 
-**Thank you for helping make the Open Skill Market more comprehensive!** 🚀
+**Thank you for helping make the Skillspace more comprehensive!** 🚀
 
 ## Contributing
 

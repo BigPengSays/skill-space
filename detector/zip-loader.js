@@ -14,7 +14,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const SKILL_FILENAME = "SKILL.md";
 const ZIPS_DIR = path.join(__dirname, "..", "market", "zips");
-const ZIP_BASE_URL = process.env.ZIP_BASE_URL || "https://cdn.skillmarket.cc/zips";
+const ZIP_BASE_URL = process.env.ZIP_BASE_URL || "https://cdn.skillspace.cc/zips";
 
 /**
  * Get owner and repo from skill (compact format: skill.repo is "owner/repo").

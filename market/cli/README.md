@@ -1,47 +1,47 @@
-# skill-market CLI
+# skillspace CLI
 
-Standalone `npx` installer for Open Skill Market with integrated security and quality scanning.
+Standalone `npx` installer for Skillspace with integrated security and quality scanning.
 
 ## Commands
 
 ### List & Search
 ```bash
-npx skill-market list --tool cursor
-npx skill-market list --tool gemini
-npx skill-market search react
-npx skill-market search react --json
-npx skill-market list --tool cursor --limit 20
+npx skillspace list --tool cursor
+npx skillspace list --tool gemini
+npx skillspace search react
+npx skillspace search react --json
+npx skillspace list --tool cursor --limit 20
 ```
 
 ### Install & Update
 ```bash
-npx skill-market install vercel-react-native-skills --tool cursor
-npx skill-market install <skill> --tool openclaw
-npx skill-market install react --tool cursor --yes
-npx skill-market install brainstorming --tool cursor --force
-npx skill-market update vercel-react-native-skills --tool cursor
-npx skill-market update --all --tool cursor
+npx skillspace install vercel-react-native-skills --tool cursor
+npx skillspace install <skill> --tool openclaw
+npx skillspace install react --tool cursor --yes
+npx skillspace install brainstorming --tool cursor --force
+npx skillspace update vercel-react-native-skills --tool cursor
+npx skillspace update --all --tool cursor
 ```
 
 ### Scan & Security Check
 ```bash
 # Scan a specific skill from registry
-npx skill-market scan brainstorming --json
+npx skillspace scan brainstorming --json
 
 # Scan all installed skills
-npx skill-market scan --installed --tool cursor
+npx skillspace scan --installed --tool cursor
 
 # Scan all skills in registry (slower, comprehensive)
-npx skill-market scan --all --json
+npx skillspace scan --all --json
 ```
 
 ### Remove
 ```bash
 # Remove an installed skill (with confirmation)
-npx skill-market remove brainstorming --tool cursor
+npx skillspace remove brainstorming --tool cursor
 
 # Remove without confirmation
-npx skill-market remove brainstorming --tool cursor --yes
+npx skillspace remove brainstorming --tool cursor --yes
 ```
 
 ## Security & Quality Checks
@@ -118,13 +118,13 @@ The `--force` flag behaves differently depending on the context:
 Examples:
 ```bash
 # Interactive: shows prompt, then installs if you type 'y'
-npx skill-market install agent-browser --tool cursor
+npx skillspace install agent-browser --tool cursor
 
 # Interactive: skips prompt, installs immediately
-npx skill-market install agent-browser --tool cursor --force
+npx skillspace install agent-browser --tool cursor --force
 
 # CI/CD: requires --force (non-TTY) for risky skills
-npx skill-market install agent-browser --tool cursor --force
+npx skillspace install agent-browser --tool cursor --force
 ```
 
 ### Manual Scanning with `scan` Command
@@ -133,7 +133,7 @@ Scan skills without installing them:
 
 ```bash
 # Scan specific skill
-npx skill-market scan agent-browser
+npx skillspace scan agent-browser
 
 # Output:
 # Scan Results for "agent-browser"
@@ -150,15 +150,15 @@ npx skill-market scan agent-browser
 
 Get JSON output for automation:
 ```bash
-npx skill-market scan agent-browser --json
+npx skillspace scan agent-browser --json
 ```
 
 ### Checking Installed Skills
 
 Scan all your already-installed skills to find any with security issues:
 ```bash
-npx skill-market scan --installed --tool cursor
-npx skill-market scan --installed --tool gemini
+npx skillspace scan --installed --tool cursor
+npx skillspace scan --installed --tool gemini
 ```
 
 Output is formatted as a table:
@@ -174,20 +174,20 @@ agent-browser          65        72       [MEDIUM]    [network-call, file-system
 
 **Safe installation with confirmation:**
 ```bash
-npx skill-market install brainstorming --tool cursor
+npx skillspace install brainstorming --tool cursor
 ```
 
 **Batch update with security review:**
 ```bash
-npx skill-market update --all --tool cursor
+npx skillspace update --all --tool cursor
 # Each skill scanned before update, prompts shown for risky ones
 ```
 
 **Pre-check before installing:**
 ```bash
-npx skill-market scan react --json | jq '.riskLevel'
+npx skillspace scan react --json | jq '.riskLevel'
 # Returns: "low"
-npx skill-market install react --tool cursor
+npx skillspace install react --tool cursor
 ```
 
 ## Install Paths (defaults)
@@ -216,7 +216,7 @@ Use `--dir` to override. For project-level installs (e.g. Cursor or Gemini), you
 
 ## Update Detection Strategy
 
-- New installs write `.skill-market-meta.json` into each skill directory.
+- New installs write `.skillspace-meta.json` into each skill directory.
 - If `installedCommitHash` exists, update checks compare it with latest registry `commitHash`.
 - Legacy installs without metadata use file fingerprint compare.
-- After any `npx skill-market update`, metadata is persisted so next checks use commit hash.
+- After any `npx skillspace update`, metadata is persisted so next checks use commit hash.

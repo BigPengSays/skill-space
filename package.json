@@ -1,7 +1,7 @@
 {
-  "name": "open-skill-market",
+  "name": "skill-space",
   "version": "1.0.0",
-  "description": "Open Skill Market - A curated collection of AI agent skills from GitHub",
+  "description": "Skillspace - A curated collection of AI agent skills from across the web",
   "type": "module",
   "main": "crawler/index.js",
   "scripts": {
@@ -15,15 +15,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/coolzwc/open-skill-market.git"
+    "url": "git+https://github.com/BigPengSays/skill-space.git"
   },
   "keywords": [],
   "author": "",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/coolzwc/open-skill-market/issues"
+    "url": "https://github.com/BigPengSays/skill-space/issues"
   },
-  "homepage": "https://skillmarket.cc",
+  "homepage": "https://skillspace.cc",
   "dependencies": {
     "@aws-sdk/client-s3": "^3.986.0",
     "adm-zip": "^0.5.16",
